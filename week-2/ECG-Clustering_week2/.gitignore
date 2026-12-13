@@ -1,0 +1,10 @@
+# dataset (download from Kaggle, too big for GitHub)
+ECG_dataset/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.vscode/
