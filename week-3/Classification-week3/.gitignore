@@ -1,0 +1,14 @@
+# dataset (download from Kaggle, too big for GitHub)
+ECG_dataset/*
+!ECG_dataset/README.md
+
+# saved models (run the code to make them again)
+model/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.vscode/

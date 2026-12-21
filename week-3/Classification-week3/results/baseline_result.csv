@@ -1,0 +1,2 @@
+model,train_accuracy,test_accuracy,test_f1_macro,depth,n_leaves,train_time_sec
+baseline,1.0,0.952,0.7906,65,1944,30.7223
