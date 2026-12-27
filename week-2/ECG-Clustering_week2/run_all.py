@@ -11,7 +11,10 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 steps = ["load_data.py", "preprocess.py", "k_mean.py", "evaluation.py", "plot_result.py"]
 
 for step in steps:
-    print("\n==========", step, "==========")
-    subprocess.run([sys.executable, os.path.join(BASE_DIR, step)], check=True)
+    print("\n==========", step, "==========", flush=True)
+    result = subprocess.run([sys.executable, os.path.join(BASE_DIR, step)])
+    if result.returncode != 0:
+        print("\nStopped at", step, "-> fix the error above and run again.")
+        sys.exit(1)
 
 print("\nDone! See results/ (csv) and figures/ (png)")

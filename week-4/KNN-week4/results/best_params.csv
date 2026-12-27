@@ -1,0 +1,2 @@
+scaler,weights,k,val_f1_macro
+none,distance,3,0.879

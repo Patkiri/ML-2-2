@@ -1,5 +1,6 @@
 # dataset (download from Kaggle, too big for GitHub)
-ECG_dataset/
+ECG_dataset/*
+!ECG_dataset/README.md
 
 # python
 __pycache__/

@@ -131,6 +131,8 @@ ECG_dataset/mitbih_train.csv
 .\.venv\Scripts\python.exe run_all.py
 ```
 
+If `ECG_dataset/mitbih_train.csv` is missing, `run_all.py` stops at the first step and shows where to put the file.
+
 ## Summary
 
 K-Means on the raw 187-point heartbeats does not match the five heartbeat classes well (ARI 0.126, NMI 0.184 with k = 5), and k = 2 cannot separate normal from abnormal beats (ARI −0.032). The clearest result is that almost all fusion (F) beats fall in one cluster, although that cluster is mixed with other classes. The main limitation is the zero padding: beats of different length look far apart for K-Means even when their shapes are similar, so the clusters follow the beat length. Using only the non-padded part of each beat, aligning the beats, or extracting features (for example RR interval, QRS width, peak height) may give clusters that follow the heartbeat type better.

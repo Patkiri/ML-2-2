@@ -1,0 +1,11 @@
+# dataset (โหลดจาก Kaggle เอง ไฟล์ใหญ่เกินไปสำหรับ GitHub)
+ECG_dataset/*
+!ECG_dataset/README.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor
+.vscode/

@@ -1,4 +1,5 @@
 import os
+import sys
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -24,7 +25,16 @@ def split_xy(df):
     y = df.iloc[:, -1].values.astype(int)
     return x, y
 
+def check_data_file(path = DATA_FILE):
+    # stop with a clear message if the dataset is not downloaded yet
+    if not os.path.exists(path):
+        print("ERROR: dataset file not found ->", path)
+        print("1. Download the dataset from https://www.kaggle.com/datasets/shayanfazeli/heartbeat")
+        print("2. Put mitbih_train.csv here -> ECG_dataset/mitbih_train.csv")
+        sys.exit(1)
+
 def load_data(path = DATA_FILE):
+    check_data_file(path)
     df = load_csv(path)
     x, y = split_xy(df)
     return x, y
